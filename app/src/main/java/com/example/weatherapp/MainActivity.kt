@@ -26,7 +26,7 @@ class MainActivity : ComponentActivity() {
 
         // 1. Créer la base de données
         val baseDeDonnees = Room.databaseBuilder(applicationContext, BaseDeDonnees::class.java, "meteo.db")
-            .fallbackToDestructiveMigration()
+            .fallbackToDestructiveMigration(dropAllTables = true)
             .build()
 
         // 2. Expliquer comment fabriquer les deux ViewModels

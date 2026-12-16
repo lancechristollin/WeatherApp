@@ -25,7 +25,7 @@ import com.example.weatherapp.viewmodel.ProfilViewModel
 // Les 4 images à mettre dans res/drawable (soleil.png, nuage.png, pluie.png, neige.png)
 val PHOTOS = listOf("soleil", "nuage", "pluie", "neige")
 
-// Affiche l'image dont le nom est donné (ou une icône si elle est introuvable)
+// Affiche l'image dont le nom est donné
 @Composable
 fun PhotoProfil(photo: String?, taille: Dp) {
     val ctx = LocalContext.current
